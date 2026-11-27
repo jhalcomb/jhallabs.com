@@ -1,0 +1,125 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  color: #f7f8ff;
+  background: #080c17;
+  --accent: #75e4da;
+  --muted: #abb7ce;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(ellipse 38rem 26rem at 72% 8%, #6e52d230, transparent);
+}
+
+.container {
+  width: min(100% - 3rem, 54rem);
+  margin-inline: auto;
+}
+
+.intro {
+  padding-block: clamp(4rem, 12vw, 8rem) clamp(2.5rem, 7vw, 4rem);
+}
+
+.intro h1 {
+  margin: 0;
+  font-size: clamp(3.25rem, 10vw, 7.5rem);
+  font-weight: 790;
+  line-height: 1;
+  letter-spacing: -0.08em;
+}
+
+.intro h1 span {
+  color: #ad9aff;
+}
+
+.intro p {
+  margin: 1.25rem 0 0;
+  color: var(--muted);
+  font-size: clamp(1.15rem, 2.6vw, 1.5rem);
+  line-height: 1.5;
+}
+
+.release {
+  display: grid;
+  grid-template-columns: minmax(0, 12rem) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 3rem);
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border: 1px solid #27314a;
+  border-radius: 1.5rem;
+  background: #101726;
+}
+
+.release img {
+  display: block;
+  width: 100%;
+  max-width: 12rem;
+  height: auto;
+  border-radius: 22%;
+}
+
+.release h2 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3rem);
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+}
+
+.release p {
+  max-width: 30ch;
+  margin: 0.75rem 0 1.5rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.download {
+  display: inline-block;
+  padding: 0.8rem 1.1rem;
+  border-radius: 0.6rem;
+  background: var(--accent);
+  color: #080c17;
+  font-weight: 650;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.download:hover {
+  background: #a8f1ea;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+footer {
+  padding-block: 1.75rem 3rem;
+}
+
+footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+}
+
+footer a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 36rem) {
+  .release {
+    grid-template-columns: 1fr;
+  }
+
+  .release img {
+    max-width: 7rem;
+  }
+}
