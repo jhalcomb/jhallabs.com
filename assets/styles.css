@@ -45,6 +45,11 @@ body {
   line-height: 1.5;
 }
 
+.releases {
+  display: grid;
+  gap: 2rem;
+}
+
 .release {
   display: grid;
   grid-template-columns: minmax(0, 12rem) minmax(0, 1fr);
@@ -54,10 +59,6 @@ body {
   border: 1px solid #27314a;
   border-radius: 1.5rem;
   background: #101726;
-}
-
-.release + .release {
-  margin-top: 1.5rem;
 }
 
 .release img {
