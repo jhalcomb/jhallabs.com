@@ -56,6 +56,10 @@ body {
   background: #101726;
 }
 
+.release + .release {
+  margin-top: 1.5rem;
+}
+
 .release img {
   display: block;
   width: 100%;
