@@ -3,7 +3,7 @@
 ## Purpose and scope
 This repository contains the public-facing **jHal Labs** website: app discovery, marketing information, support, and app-specific privacy policies. It is **not** an application source repository. Maintain a clean, fast, responsive, accessible static site suitable for GitHub Pages.
 
-This is the primary repository for **jhallabs.com**, the catalog and support site for jHal Labs software. The games catalog features NineRally Sudoku, WordSearch Rally, Word Scramble Rally, and Dice Rally. **NetStudy: Enterprise** may be added when its published details and placement are confirmed.
+This is the primary repository for **jhallabs.com**, the catalog and support site for jHal Labs software. The games catalog features Circuit Shift, NineRally Sudoku, WordSearch Rally, and Dice Rally. **NetStudy: Enterprise** may be added when its published details and placement are confirmed.
 
 Maintain the established **`<jHal /> Labs`** branding and the existing visual style unless the user explicitly requests a redesign.
 
@@ -22,7 +22,8 @@ Maintain the established **`<jHal /> Labs`** branding and the existing visual st
 - `privacy/index.html` — privacy policy index at `/privacy/`.
 - `privacy/ninerally-sudoku.html`
 - `privacy/wordsearch-rally.html`
-- `privacy/word-scramble-rally.html`
+- `privacy/circuitshift/index.html` — Circuit Shift policy at `/privacy/circuitshift`.
+- `privacy/word-scramble-rally.html` — unlisted policy retained for existing links.
 - `privacy/dice-rally.html`
 - `404.html` — fallback page.
 - `.github/workflows/static.yml` — deploys a static GitHub Pages artifact from the `main` branch.
@@ -66,7 +67,7 @@ Use the actual app's **public display name** in website copy. Descriptions must 
 ## App-specific marketing guardrails
 - **NineRally Sudoku:** shared Sudoku puzzles, solo/nearby multiplayer and iPhone/iPad as supported by the **current** build; verify competitive rules and player counts before claiming them.
 - **WordSearch Rally:** word-search game (not crossword); use the public name **WordSearch Rally** even if project files say `WordRally`. Verify the currently shipped themes, difficulties, modes and number of players.
-- **Word Scramble Rally:** word-scramble game. Verify release status and compatibility before adding a download link or expanding device claims.
+- **Circuit Shift:** solo circuit puzzle game for iPhone. Verify the App Store listing before adding a download link.
 - **Dice Rally:** five-dice game, Classic/Advanced options, solo and nearby multiplayer; **four players total**, not four *additional* players. Verify mode details and supported devices against the release build.
 - **NetStudy: Enterprise:** technical study app focusing on the **CCIE Enterprise Infrastructure v1.1** blueprint. Clearly identify it as an **independent study tool, not endorsed by or affiliated with Cisco**. Do not imply official questions, guaranteed exam success, or current paid/free tiers unless verified. Check the published app's question count and platform support before advertising them.
 
@@ -74,7 +75,7 @@ For every app, use an actual App Store product URL only when verified. If the ap
 
 ## URLs, domain names, support, and privacy
 - Use `https://jhallabs.com/` for new public URLs. Cloudflare manages DNS, and GitHub Pages hosts the site. Check live HTTPS and route availability before handing out a URL as ready to use.
-- Use `/games/` for the catalog, `/support/` for shared app support, and `/privacy/<app-slug>.html` for individual policies. Link every policy from `/privacy/`. Use root-relative internal links and absolute canonical URLs on `jhallabs.com`.
+- Use `/games/` for the catalog and `/support/` for shared app support. Preserve existing per-app policy paths and link active apps from `/privacy/`. Use root-relative internal links and absolute canonical URLs on `jhallabs.com`.
 - Preserve the existing `games.jhallabs.com` and historical `jhalcomb.github.io` URLs during the migration. App Store Connect and installed app builds may still reference them. Before retiring the legacy site, verify that old deep links reach their corresponding pages.
 - The published support address in the site source is `support@jhallabs.com`. Confirm any change before updating it across the site.
 - Privacy-policy language must match the **actual app build and third-party SDK behavior**. Don't claim 'no data collected,' 'offline only,' or 'no analytics' based only on marketing metadata. Flag unverified privacy claims for user review; don't invent legal disclosures.
